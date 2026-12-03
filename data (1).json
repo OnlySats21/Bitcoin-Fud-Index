@@ -1,0 +1,152 @@
+{
+  "checked": "12/03/2026, 9:00 AM ET",
+  "weekRange": "11/27–12/03/2026",
+  "market": "snapshot 12/03/2026, 6:45 AM ET",
+  "postLine": "The #1 driver is the NSA's post-quantum warning. Even the agencies said there's no immediate threat to today's crypto. Nobody cracked Bitcoin.",
+  "ath": 126080,
+  "price": 52876.85,
+  "priceTime": "6:45 AM ET (Fortune)",
+  "chg24": -11.6,
+  "chg30": -31.33,
+  "low": 50800,
+  "day": {
+    "fng": 13,
+    "etfFlowM": 190.24,
+    "etfLabel": "+$190M on 12/02 (streak snapped)",
+    "liqM": 829,
+    "fed": 96.1
+  },
+  "week": {
+    "fng": 12,
+    "etfFlowM": -3988.76,
+    "etfLabel": "−$4.18B over 10 sessions, then +$190M (11/17–12/02)",
+    "liqM": 829,
+    "fed": 96.1
+  },
+  "stories": [
+    {
+      "id": "nsa",
+      "win": [
+        "day",
+        "week"
+      ],
+      "date": "12/02–12/03",
+      "s": 5,
+      "r": 5,
+      "v": "over",
+      "vt": "Overblown (for now)",
+      "t": "NSA + 8 tech giants: move to post-quantum crypto “immediately”",
+      "b": "The NSA, CISA and ONCD said AI labs disclosed discoveries affecting some cryptography in use. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call. BTC dropped as much as ~15%, tagging ~$50.8K.",
+      "rc": "The same agencies said the AI advances pose no immediate, widespread threat. No attack on Bitcoin's keys has been shown. The long-term quantum upgrade is real homework for Bitcoin devs — not a hack.",
+      "src": "Unchained, Decrypt, Bitcoin Magazine"
+    },
+    {
+      "id": "ant",
+      "win": [
+        "week"
+      ],
+      "date": "11/30–12/01",
+      "s": 4,
+      "r": 5,
+      "v": "false",
+      "vt": "False",
+      "t": "“Anthropic's AI cracked Bitcoin” rumor",
+      "b": "Four Anthropic papers on lattice cryptography went viral as “AI broke encryption.” BTC slid to $57,794 before bouncing to $61,428 once the facts landed.",
+      "rc": "The papers are theoretical and target lattice math used in post-quantum standards. Bitcoin uses no lattice crypto. Anthropic said the results have no real-world impact on today's systems.",
+      "src": "Bitcoin.com News, Yahoo Finance, Unchained"
+    },
+    {
+      "id": "etf",
+      "win": [
+        "week"
+      ],
+      "date": "11/17–12/01",
+      "s": 4,
+      "r": 4,
+      "v": "real",
+      "vt": "Real — fading",
+      "t": "Record ETF bleed: −$4.18B in 10 sessions",
+      "b": "The biggest 10-session outflow since spot ETFs launched, about 86% of it from BlackRock's IBIT.",
+      "rc": "The streak snapped on 12/02 with +$190M of inflows. Glassnode and Bitfinex tie roughly 40% of recent outflows to hedge-fund basis-trade unwinds — not holders giving up.",
+      "src": "Farside via crypto.news, Bitfinex via TokenPost, SoSoValue"
+    },
+    {
+      "id": "msci",
+      "win": [
+        "week"
+      ],
+      "date": "11/30",
+      "s": 3,
+      "r": 4,
+      "v": "over",
+      "vt": "Misread",
+      "t": "MSCI drops Strategy — “forced selling” fears",
+      "b": "Strategy left the MSCI USA Index at the 11/30 close; JPMorgan estimated up to $2.8B of index-fund selling.",
+      "rc": "Index funds sell the stock, not the bitcoin. Strategy's 11/30 8-K shows it bought 1,195 BTC from 11/23–11/29.",
+      "src": "SEC EDGAR 8-K, 24/7 Wall St."
+    },
+    {
+      "id": "sats",
+      "win": [
+        "day",
+        "week"
+      ],
+      "date": "12/03",
+      "s": 3,
+      "r": 4,
+      "v": "noise",
+      "vt": "Noise",
+      "t": "Satoshi-era wallets wake up after ~17 years",
+      "b": "Whale Alert flagged 13 addresses of 50 BTC each moving for the first time since ~2009, several out of old pay-to-public-key formats.",
+      "rc": "Kairos Research called one early miner's transfers a custody upgrade, not a sale. Moving coins to newer addresses hides exposed public keys — careful holders, not panic sellers.",
+      "src": "Bitbo, Crypto Briefing, TFTC"
+    },
+    {
+      "id": "fed",
+      "win": [
+        "day",
+        "week"
+      ],
+      "date": "12/09 FOMC",
+      "s": 3,
+      "r": 3,
+      "v": "real",
+      "vt": "Real — priced in",
+      "t": "Fed rate hike all but locked for 12/09",
+      "b": "CME FedWatch shows ~96% odds of a quarter-point hike to 4.00–4.25%, with the 10-year Treasury yield above 5%.",
+      "rc": "A real headwind for risk assets, but markets have priced it for weeks. A softer-than-feared message would be fuel.",
+      "src": "CME FedWatch via Investing.com / nacionale.com"
+    },
+    {
+      "id": "rp",
+      "win": [
+        "day",
+        "week"
+      ],
+      "date": "12/03",
+      "s": 3,
+      "r": 3,
+      "v": "real",
+      "vt": "Real — bottom zone",
+      "t": "BTC breaks below realized price (~$52.8K)",
+      "b": "The average holder's cost basis — first break since 2023. The average coin is now at a loss.",
+      "rc": "Glassnode notes bottoms in 2015, 2018–19 and 2022 formed in these periods, though price often stayed below for months.",
+      "src": "Glassnode via ForkLog, Bitcoin Magazine"
+    },
+    {
+      "id": "dc",
+      "win": [
+        "day"
+      ],
+      "date": "12/03",
+      "s": 2,
+      "r": 3,
+      "v": "noise",
+      "vt": "Lagging signal",
+      "t": "50/200-day “death cross” closing in",
+      "b": "The 50-day moving average is converging on the 200-day as price trades under both.",
+      "rc": "It confirms a drop that already happened. It predicts very little on its own.",
+      "src": "KuCoin News, Cestrian"
+    }
+  ]
+}
